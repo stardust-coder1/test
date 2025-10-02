@@ -1,0 +1,3 @@
+﻿  test_10_2_7.cpp
+test_10_2_7.obj : error LNK2005: _main 已经在 test_10_2_6.obj 中定义
+D:\Gitee（代码C语言版）\test\test_10_2_5\Debug\test_10_2_5.exe : fatal error LNK1169: 找到一个或多个多重定义的符号
