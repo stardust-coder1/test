@@ -1,0 +1,2 @@
+﻿  test.cpp
+D:\Gitee（代码C语言版）\test\test10_26_2\test10_26_2\test.cpp(29,5): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
