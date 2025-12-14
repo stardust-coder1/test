@@ -1,0 +1,4 @@
+﻿  test12_13.cpp
+D:\Gitee（代码C语言版）\test12_13\test12_13\test12_13.cpp(89,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Gitee（代码C语言版）\test12_13\test12_13\test12_13.cpp(121,9): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\Gitee（代码C语言版）\test12_13\test12_13\test12_13.cpp(187,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
